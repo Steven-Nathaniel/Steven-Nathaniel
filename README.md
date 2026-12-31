@@ -1,6 +1,6 @@
 # Halo, saya Steven Nathaniel 👋
 
-Mahasiswa S1 Sistem Informasi di **Universitas Multimedia Nusantara** yang berfokus pada **data analytics** dan **business intelligence**. Saya sedang mencari kesempatan magang sebagai Data Analyst / BI.
+Mahasiswa semester 5 Program Studi Sistem Informasi di **Universitas Multimedia Nusantara** yang berfokus pada **data analytics** dan **business intelligence**. Saya sedang mencari kesempatan magang sebagai Data Analyst / BI.
 
 **Tools:**
 
