@@ -4,7 +4,7 @@ Mahasiswa semester 5 Program Studi Sistem Informasi di **Universitas Multimedia 
 
 **Tools:**
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![Google BigQuery](https://img.shields.io/badge/Google_BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge) ![SAS Viya](https://img.shields.io/badge/SAS_Viya-0766D1?style=for-the-badge) ![UML](https://img.shields.io/badge/UML-6C3483?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![Google BigQuery](https://img.shields.io/badge/Google_BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge) ![SAS Viya](https://img.shields.io/badge/SAS_Viya-0766D1?style=for-the-badge) ![UML](https://img.shields.io/badge/UML-6C3483?style=for-the-badge) ![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge) ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge) ![HTML/CSS/JS](https://img.shields.io/badge/HTML%2FCSS%2FJS-E34F26?style=for-the-badge)
 
 ## Proyek Pilihan
 
@@ -28,6 +28,17 @@ Setiap repositori proyek data berisi kode atau file dashboard, screenshot, serta
 | [Sistem Pelaporan Bullying RespectTalk](https://github.com/Steven-Nathaniel/respecttalk-system-design) | UML | Analisis proses bisnis serta use case, activity, dan class diagram untuk tiga peran pengguna |
 
 Repositori perancangan sistem berisi ringkasan proyek dan gambar diagram UML di folder `images/`.
+
+## Pengembangan Aplikasi dan Website
+
+| Proyek | Tools | Ringkasan |
+|---|---|---|
+| [StockEase – Aplikasi Inventaris](https://github.com/Steven-Nathaniel/stockease-inventory-app) | C#, Windows Forms, SQL Server | Mutasi stok dengan scan barcode, dashboard, Crystal Reports, dan tiga peran pengguna |
+| [Aplikasi Manajemen Keuangan Pribadi](https://github.com/Steven-Nathaniel/personal-finance-manager-java) | Java, OOP | Transaksi, tabungan, tagihan, dan analisis keuangan dengan linked list, stack, dan queue |
+| [GenSafe – Website Edukasi Kesetaraan Gender](https://github.com/Steven-Nathaniel/gensafe-web) | HTML, CSS, JavaScript | Modul edukasi, kuis, forum, pelaporan anonim, konsultasi, dan SOS ([demo](https://steven-nathaniel.github.io/gensafe-web/)) |
+| [PLASTIK-KU – Website Katalog](https://github.com/Steven-Nathaniel/plastikku-catalog) | HTML, CSS, JavaScript | Katalog produk, keranjang, simulasi transaksi, dan dashboard admin ([demo](https://steven-nathaniel.github.io/plastikku-catalog/)) |
+
+Repositori GenSafe dan PLASTIK-KU berisi versi demo yang dibangun ulang berdasarkan laporan proyek, karena kode aslinya hilang.
 
 ## Kontak
 [Portofolio](https://steven-nathaniel.github.io) · [LinkedIn](https://www.linkedin.com/in/steven-nathaniel-71877b324) · stevnataniel@gmail.com
