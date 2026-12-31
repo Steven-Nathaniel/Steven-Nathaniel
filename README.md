@@ -2,7 +2,9 @@
 
 Mahasiswa S1 Sistem Informasi di **Universitas Multimedia Nusantara** yang berfokus pada **data analytics** dan **business intelligence**. Saya sedang mencari kesempatan magang sebagai Data Analyst / BI.
 
-**Tools:** SQL (Google BigQuery) · Python (Pandas, scikit-learn, Matplotlib, Seaborn) · R · Excel · Power BI (DAX, Power Query) · Tableau · SAS Viya · UML
+**Tools:**
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![Google BigQuery](https://img.shields.io/badge/Google_BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge) ![SAS Viya](https://img.shields.io/badge/SAS_Viya-0766D1?style=for-the-badge) ![UML](https://img.shields.io/badge/UML-6C3483?style=for-the-badge)
 
 ## Proyek Pilihan
 
@@ -28,4 +30,4 @@ Setiap repositori proyek data berisi kode atau file dashboard, screenshot, serta
 Repositori perancangan sistem berisi ringkasan proyek dan gambar diagram UML di folder `images/`.
 
 ## Kontak
-[LinkedIn](https://www.linkedin.com/in/steven-nathaniel-71877b324) · stevnataniel@gmail.com
+[Portofolio](https://steven-nathaniel.github.io) · [LinkedIn](https://www.linkedin.com/in/steven-nathaniel-71877b324) · stevnataniel@gmail.com
